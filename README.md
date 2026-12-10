@@ -9,13 +9,13 @@ Transformar datos transaccionales crudos en un Dashboard interactivo (Business I
 
 ## 3. ❓ Preguntas y Respuestas (Hallazgos)
 * **¿Cuál es el ingreso total y la ganancia acumulada de la empresa?**
-  * **Respuesta:** El dashboard revela ventas totales por **$2,297,200.86** (más de 2.2 millones) y una ganancia acumulada de **$286,397.02**.
+   El dashboard revela ventas totales por **$2,297,200.86** (más de 2.2 millones) y una ganancia acumulada de **$286,397.02**.
 * **¿Cómo han evolucionado las ventas a lo largo de los años (tendencia)?**
-  * **Respuesta:** Las ventas muestran una tendencia de **crecimiento exponencial y constante** desde 2014 hasta 2017, lo que indica una excelente salud financiera.
+   Las ventas muestran una tendencia de **crecimiento exponencial y constante** desde 2014 hasta 2017, lo que indica una excelente salud financiera.
 * **¿En qué estados se concentra la mayor cantidad de ingresos?**
-  * **Respuesta:** El mapa geográfico muestra que los estados de **California** y **Nueva York** concentran la mayor cantidad de ingresos (burbujas más grandes).
+   El mapa geográfico muestra que los estados de **California** y **Nueva York** concentran la mayor cantidad de ingresos (burbujas más grandes).
 * **¿Cómo se comportan las ventas si filtramos por región (Este, Oeste, Central, Sur)?**
-  * **Respuesta:** El Dashboard permite interactividad. Al filtrar, se observa que la región **West (Oeste)** es la más rentable, seguida de East (Este). Las regiones Central y South tienen un volumen considerable pero márgenes más ajustados.
+   El Dashboard permite interactividad. Al filtrar, se observa que la región **West (Oeste)** es la más rentable, seguida de East (Este). Las regiones Central y South tienen un volumen considerable pero márgenes más ajustados.
 
 ## 4. 🧹 Limpieza de Datos
 * **ETL en Python (Pandas):** Conversión de la columna de fechas a formato `datetime`.

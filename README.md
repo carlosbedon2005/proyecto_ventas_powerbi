@@ -42,8 +42,3 @@ La visualización de datos es la herramienta más poderosa para la toma de decis
 ## 9. 🚀 Próximos Pasos
 * Agregar gráficos de rentabilidad por categoría de producto (Tecnología vs. Muebles).
 * Conectar el Dashboard a una base de datos en vivo (SQL Server) para que se actualice automáticamente.
-
-## 10. 📸 Capturas de Pantalla
-*Vista previa del Dashboard interactivo:*
-![Dashboard de Ventas](Dashboard_Ventas_Superstore.png)
-*(Nota: Asegúrate de exportar una imagen de tu dashboard de Power BI y nombrarla así en la carpeta del proyecto).*
